@@ -1,0 +1,269 @@
+[0:00] Okay. Yeah. Good evening everyone. I thought we can have a call together. Pradhan and me
+[0:10] connected earlier in the day just to put some expectation. Where are you Pradhan right
+[0:16] now? I'm in Pune. Yeah, okay. Yeah.
+[0:20] I just had a question. Looks like only the old men are not camera shy on a call.
+[0:25] I told them actually. Okay, Chris has come. So Avanthika had a problem. I think.
+[0:40] I'm sitting on my bed.
+[0:42] One of the things is to have the camera ready whenever we take calls. Pradhan correct me
+[0:52] if I'm wrong. We always come on camera because the interaction will increase a lot.
+[0:58] So, yeah, it's important that, yeah.
+[1:03] No, whatever way it's okay. I think and maybe from next time it's work. So I think you have to be a bit professional about that side.
+[1:16] We'll discuss that. And I'm apparently doing a project with no one people. So it's okay.
+[1:22] Now, Pradhan and me connected. Actually, the thing is now we wanted to just lay out the expectation of what we want to get out of this project.
+[1:33] Very clearly laid out so that you can all work together and get this delivered for us actually. So that is the purpose of this call.
+[1:45] I'll be brief. Pradhan can add on and here's some thoughts as well on how things will need to be worked out.
+[1:53] So essentially what we need is at the end of this project on 31st of December, we need three things from all of you.
+[2:04] One is I think the one is a layout or the wireframe of how this software will look and as part of the design, I think you need this upfront so that when you create the software or design it, you would know you need to know what you're trying to do.
+[2:24] So I think Pradhan had some detail. You have to say that rather than rushing into the software development side, you rather learn the whole cycle of software development as to creating the requirement document design, validating it before you
+[2:41] plunge into any coding or using whatever software glory if you put all that you can generate this in a day or less than an hour. But we don't want you to be rushing in Pradhan definitely had this idea that we need to go through the cycle of doing a project which is requirement design.
+[3:03] Then you go into the coding then a bit the testing so the classical life cycle is where we need to be doing but end of the project the deliverable will be one the layout and the wireframe which we need to be doing upfront.
+[3:18] Second is working software with back end and front end for four modules why we why we picked up four modules because four of you are there.
+[3:29] Each of you can pick up one area and somebody can champion it across these four modules are one is governing bodies. Okay, just to explain I hope all of you could go through the report you may not understand it but at least the cycle.
+[3:44] One is governing bodies like BCCI. There is hockey Federation that is swimming like that that is one you need somebody needs to understand and list out all the governing bodies a layout of a page.
+[3:57] Then I have a search facility on if I put hockey which are the leaks coming which are the governing bodies like that. That is one one requirement I need an admin module. I need to enter the data then I need to be displayed on the main page.
+[4:13] Second is more logical sports clubs across that clubs are also listed the clubs are like RCB then you have Rajasthan Royals then there are clubs operating in WPL again some specific that is a woman primarily there is Prime volleyball so clubs 50 clubs of India should be the samples that we need to be listing.
+[4:39] That is I'll come to that once you create the metadata you can create for 50 or 100 but we'll restrict the data entry to 50. Third is events that are coming up till 2030 in sports that is ICC event Commonwealth game and World Cup one of some of them would be there there will be some junior championship but at least a major events that are coming up in India the metadata for this.
+[5:03] Yeah, present you at this story just a logistical question.
+[5:08] Who ever set this call have you set on transcription or something to take on what's happening.
+[5:14] Yeah, I'm because you will not I am I am recording the call I'm recording the call.
+[5:20] Okay, cool. Thanks.
+[5:22] Okay, so the third is the events page which will list out the major events for coming till 2030. Okay, again 50 events, which is ICC tournament. I'm not giving very prescriptive but for you to do a bit of analysis you need to understand this subject also well and that is where one request I have is that if you have any doubt on that area understanding of the area unless you understand this area you may not be able to do that.
+[5:52] Please reach out to Pradhan or me to call directly don't waste time on this one just call us directly and we'll answer that. Fourth is sports infrastructure sports infrastructure is stadiums and this one so we need to list out 50 big, biggest stadium and Narid Ramodi stadium is one of the biggest with almost 1.35 lakhs who can but then there are one today then there are hockey stadiums in Orissa 50.
+[6:22] 20 stadiums of India across ports don't put everything cricket but that will decide later but not right now so when you do this these four you need we need to have an admin module we need to have the ability to enter and one display screen of how it will look like across these four areas so each of you can pick out your area in discussion which is the last requirement of this is a slide pack of 20 not more than 20 slides.
+[6:51] Covering what are what are we trying to do elevate sports in India then what is the purpose of it what is the vision of this and then give some sample of the layout and all that.
+[7:04] We will also create a business plan just to get a business sense of why we are doing it and that we will do it later ideally should have been done upfront but we will parallelly do it that will become for you to go and sell to anybody that we have this idea.
+[7:20] Can you fund us or should we do it or whatever this is the three requirement I'll pause here Pradhan you want to add anything and then you can hear from.
+[7:31] Thanks Prashant thanks for that you know what you're looking for I think a couple of things that you need to keep in mind as a team is a just hold on please one sec.
+[7:46] Yeah sorry just give me 30 seconds. Yeah I know no issues now I think they pulled you from it but before Pradhan comes on board any questions from anybody hope you understand this area to some extent or any thoughts initial.
+[8:12] Nothing happened so far if I have a last.
+[8:24] Okay Krish.
+[8:26] Sir we are just crunching all the 16 sectors into those four modules.
+[8:31] No no no we are only doing four modules we are not thinking that.
+[8:35] Yeah if you if you get back never now.
+[8:39] Yeah.
+[8:40] Yeah we will go in a face manner Pradhan also had an idea not to overwhelm all of you with the big stuff and then not understanding face wise into and then once we complete this that is accurate.
+[8:55] Avanthika any question from your side.
+[8:57] No no no.
+[9:04] Okay and Shreya.
+[9:07] Nothing for now.
+[9:09] I have a couple of questions.
+[9:11] Yeah please Pradhan.
+[9:12] You're on mute.
+[9:22] I'm just saying that guys as much as Prashant has given us an overview and what it entails.
+[9:30] Please bear in mind that with AI what it does is brings down the turnaround time between phases but does not thought circuit the phases of a huge and software life.
+[9:43] As long as you're not in approaching it in that sense your ability to give him a product that is working with these XYZ that is looking for becomes easier.
+[9:55] Right.
+[9:59] If you take the transcript.
+[10:02] Stop it into.
+[10:04] Plot.
+[10:05] Especially get answers.
+[10:07] Please him a happy man if we've all come to one to four.
+[10:13] Right and that I don't think he maintained even from his side.
+[10:17] He's looking at seeing hey why this is some real world.
+[10:21] Most people get some all too far so bloody project to work on you're like getting a real time project to work on with a.
+[10:30] Legit.
+[10:32] A brand name like a KPMG.
+[10:35] Right.
+[10:36] You need not say it on your certificate but at least you're talking and doing things on those lines.
+[10:41] Understand that a lot of it is driven by.
+[10:46] How will you do it because not enough people.
+[10:49] Question your ability to walk them through the process becomes all the more relevant.
+[10:55] I don't know how many of you process and all the stuff that he had done over that four to five hours the other day.
+[11:02] Right.
+[11:03] If you look at the five I did not cringe on the process.
+[11:08] You still have to get there but we didn't cringe on the process.
+[11:12] Whether it was a wireframe like what pressure says whether it was to do with understanding the domain whether it is to do with.
+[11:20] Ability to say what kind of tools we use.
+[11:23] What is the tech you use what is the PRD PRD.
+[11:27] What are the constitutional plans.
+[11:29] What are the.
+[11:30] We went on the steps we shot so he did the turnaround time.
+[11:34] Not the process.
+[11:37] And that's something that you'll need to be aware and hopefully before December 31st I'll know who your fourth team member is.
+[11:48] I'm really sorry for this.
+[11:51] If your friends have told you anything of the interaction the other day you know that I'm joking and there's nothing you want to.
+[11:58] Yeah I've heard a lot of things.
+[12:01] They all praised you.
+[12:03] It plays me because I was being a nice guy.
+[12:06] Reality will hit them later.
+[12:12] Coming back to where we are right.
+[12:14] I saw all of you just getting more and more serious that's why I just derailed the conversation.
+[12:19] So that we get back.
+[12:20] So it's not about getting over it's about putting your thought group.
+[12:24] Yeah.
+[12:25] Now if you look at it you have a less than two week or three week project break it down into still what Prashant mentioned.
+[12:32] I take two days to understand the domain divide and conquer each of you all are going into it understanding come back compile it share it with Prashant and me and say what you'll understand.
+[12:42] Right.
+[12:43] Look at the requirement document very differently now because he has clearly articulated what he wants.
+[12:50] You know that you did as a process changes but you can't change it all like one change it in a structured way change it method only methodically and then go into wire framing again.
+[13:02] Right.
+[13:03] Work flow is different from wire framing get the workflow right.
+[13:07] What he's asked you to do is the work flow the block diagram of how things flow what he requires and come at the wire frame is the ability to visualize what it may look like and then your back and then content is to make it a reality.
+[13:25] Right.
+[13:26] So that's the way he's looking at the breaking up of this and that's where you all will need to look at how do we put this together.
+[13:33] I'll stop here but I'm hoping that between Prashant and me we have such the expectations of what is required in the next few weeks.
+[13:43] Yeah.
+[13:44] Just thanks Pradhan just as a clarity.
+[13:47] I'm coming from a more business and the customer here and I'm not the most technical person from a viewpoint of back and front and then hosting it on AWS.
+[14:04] So Pradhan comes with that expertise in a lot more sense and he has done a lot more software projects and delivered it.
+[14:13] In fact he did some work for KPMG as well as his team.
+[14:17] So I am purely as a customer giving you what I want and Pradhan so that we just to distinguish the thing between us as well.
+[14:28] I don't get so much into the technical side.
+[14:31] He is technical.
+[14:32] He can guide you in terms of because he was going through the process but you will have to create a whole of the technical analysis of it the design of it.
+[14:42] What front and what back and which backend will you use?
+[14:47] Are you finally going to use cloud for it?
+[14:49] So those things are I'm not going to get in at all.
+[14:52] But for me it is at the end of the day delivery that needs to be done as a project.
+[14:57] So that's the way and you can just I'll wait it out in terms of the functionality and the feature.
+[15:04] So just to be clear on the roads and between four of you you can take one area that also I'm not getting in you just but we need a plan.
+[15:15] So my suggestion present as well is that on Monday evening and on Thursdays we can have a 30 minutes call.
+[15:23] You can present or you can we can just discuss where it is any any anything you are bottleneck in between also in many projects and see this is why we are doing it is also for you to get a hang of actual life project.
+[15:38] Actual life project don't wait till those timeline just call up get you it is all initiated from your side you can set up a call from your side we will join whatever be that.
+[15:49] But the onus is on you and Monday and Thursday we'll have a regularize 30 minutes or 15 minutes call just to make sure that we are on track that we will do but otherwise also just don't wait it's on the onus is on you.
+[16:02] Yeah so I'll pause here the areas that I mentioned governing bodies sports clubs are more natural events sports infrastructure both three of them are pretty logical.
+[16:17] A club is like a Bangalore event is like ICC tournament or a football World Cup infrastructure is like a stadium or so governing bodies do any of you understand or you you are okay to do something there or you need a further understanding of that area.
+[16:37] I'm just asking directly.
+[16:39] I think a further understanding will be better.
+[16:43] Govending bodies is like EIFF no.
+[16:46] No, AFF yeah so Chris you understand that areas well.
+[16:50] I mean yeah I got a hang of it I got the hang of it the federations you are talking about.
+[16:54] No federations all the federations like BCC IAFF hockey leagues like that those are federations and this one.
+[17:03] So if you have to enter that that becomes what is the data for it.
+[17:08] So I just send one sample of the league we don't want leagues here but just as what do you do what are the input you require from a screen viewpoint.
+[17:17] That's a sample okay so Chris if you understand that yeah between two or four of you pick part of our area but I'm just saying then we don't need to change governing bodies to something else just we'll stick with that.
+[17:30] Okay clubs everybody understands.
+[17:33] Okay events everybody understands events are like cornfield game infrastructure you understand.
+[17:41] Okay.
+[17:43] Any other questions or thoughts from any of you present.
+[17:49] I will understand the difference between governance and governing body.
+[18:01] So the governance is really how do you how do you go about the entirety of not only just the projects the cadence of the project.
+[18:12] What do you ensure you're taking care of whether it is like we spoke about DPD which is the data regulation governance is also how are you updating the stakeholder.
+[18:26] What is the periodic timelines in which you're giving him demos.
+[18:32] Right governance is the proper documentation handover documents whether it's read me file whether it's a manual of usage of the platform.
+[18:40] All that comes under the governance of how do we put about governing body and all of that is part of your teacher list and and and personas or people who are using it.
+[18:52] But the governance is what we need to also be important because you're working with a with an organization I know organization that has personal data have huge brand names and huge amount of market update.
+[19:08] So that's a double it's work and that's why ability whatever how small it is how are we putting the dark rail so that what he gets at the end of the day is safe got it.
+[19:19] Yeah.
+[19:20] And if you are worried that any such stage.
+[19:23] Make it a click through prototype for crying out loud but don't get into a coded back in the front end that causes more.
+[19:31] It's OK for us to lift our hands up and have pressure on what we built this out have your team build the rest but not given something that killed it.
+[19:40] Yeah.
+[19:41] Given something that is an entire flow through everything real time real time synthetic data.
+[19:47] Please remember synthetic data is not given by the customer itself.
+[19:50] It's not by you by using it.
+[19:52] But it's real time because you're you're focused on what the actual bodies clubs players.
+[20:00] And now because it opens up information and even the simply getting a caveat of saying that this is for demo purposes only.
+[20:09] Yeah.
+[20:10] Because come come may 20 27 anything on DP DC will burn the entire entire lineup.
+[20:18] To be very very cognizant of it and why we are reading about the club the government has a governing bodies and all of that understanding is the main please read up about this.
+[20:28] Please read up about best practices with read up about the process in which you're using the idea that long talk about what is the day is what is the day is all of that.
+[20:38] It's going to be I mean I was telling fresh and this is going to be a big three weeks.
+[20:43] I don't know if they have up for it but it looks like as the smiling face.
+[20:51] I think I still can't see you.
+[20:55] Oh sorry.
+[20:56] I forgot.
+[20:57] Yeah.
+[20:58] After 50 or written off in today's world.
+[21:01] I'm just saying I got to know about it during the conversation.
+[21:07] After 50 or all this.
+[21:09] Yes.
+[21:10] Yes.
+[21:13] I guess telling me that I have a different opinion.
+[21:17] That's so my pet but actually I think you should ask more questions.
+[21:25] Yeah.
+[21:26] This is a semi formal setup and I've come for a meeting and waiting for someone but just be honest.
+[21:35] Sir if I may what would be the word would we have to report to you back by the next meet potentially.
+[21:44] I know that if I was to discuss among us is looking to it more and I thought I'll be Italy and just like discuss between us and come about clear goals and distribute our jobs.
+[21:56] Apart from that is there anything you're expecting us.
+[21:59] So I think this pace at which you move is decided by you all and obviously there is a thing we are here to support you.
+[22:10] I would expect generally in together and work out what are you trying to do.
+[22:20] Okay.
+[22:21] What is the purpose of it.
+[22:23] Whatever I mentioned the purpose vision that I think you all need to discuss and understand the second is I think thoroughly that's why I send the document.
+[22:34] You're all more familiar.
+[22:36] You have the books as much more comfortable online.
+[22:42] You just go through what is sports in India and maybe that four areas the governing in fact in this book each of them are separate chapters if you need to understand that separate.
+[22:54] Third is I think what Pradhan is eluding is very important if you don't plan directly and create the software understand what are you the spec for it.
+[23:06] The design when you are working with software with front end with the design but at least more the requirements that at least clear it up very clearly that what are you trying to weigh how the front end will look what schema you need or the thing.
+[23:22] So just plan see I truly believe in one thing if you're cutting a tree which takes if you sharpen the access seven hours you can cut the tree in 30 minutes.
+[23:32] If you don't do that you will spend a lot more time so it's your ability to sit together plan who will do what discuss and you all can meet up once in a while or you're comfortable online I believe to you.
+[23:47] But I think that planning and allocation of responsibilities once you do it.
+[23:53] Bet it out with Pradhan as to are we heading in the right direction.
+[23:57] This this is the way we should think I just to answer your question very good question.
+[24:04] Got it.
+[24:07] Any other question please free I think we have you should be asking a lot more questions but anything you have the understanding of this for ideas expectation in it particularly.
+[24:27] You all done some software no so I think all of you work together on that or.
+[24:33] No actually me and Tika and Mania worked on on hackathon together.
+[24:41] Yeah.
+[24:43] You have more legs now.
+[24:54] Yeah.
+[25:05] I mean for now it's not my idea.
+[25:09] It's not yet because you haven't done much like so.
+[25:13] Once we start actually working on this I know like I understand what did they do.
+[25:19] Okay.
+[25:20] Now one Tika.
+[25:23] I think we're going to get some hurdles but for now it's all fine.
+[25:29] Okay.
+[25:30] Good.
+[25:31] Speed.
+[25:32] Okay.
+[25:33] So.
+[25:34] I think we're going to get some hurdles but for now it's all fine.
+[25:37] Okay.
+[25:38] Good.
+[25:39] Speed.
+[25:40] Okay.
+[25:41] So.
+[25:42] So.
+[25:43] So.
+[25:44] So.
+[25:45] So.
+[25:46] So.
+[25:47] So.
+[25:48] So.
+[25:49] So.
+[25:50] So.
+[25:51] Okay.
+[25:52] Okay.
+[25:53] Good.
+[25:54] Say.
+[25:55] biking mind at any point of time it's very important.
+[25:57] There's no hierarchy here.
+[25:59] We're supposed to be at above 50 but we are still young in our minds so there's no agent.
+[26:07] Just feel free to ask anything that you feel and challenges as well.
+[26:12] Yeah.
+[26:13] That's the purpose of this one we need a working software.
+[26:16] We'll hold you accountable for that, but I think enjoy the process and the way you work.
+[26:22] Okay, it's learning. Okay, so fine. I think I'm also picking up what some of you do,
+[26:30] instant emojis and all that, which we're learning for us as well.
+[26:34] So Pradhan has left the call.
+[26:40] Okay, so any other questions from your... Pradhan, that's it from Aril.
+[26:45] I just thought he had just thought... Just a question for all of you guys.
+[26:50] Hello, welcome to come and work out of my office whenever you want to.
+[26:55] When you're stuck in terms of something, technical or something,
+[26:59] we need some help from our team, feel free to.
+[27:02] But I think the key is the... I think Roshan has empowered you all in terms of the flexibility
+[27:09] on how to do this, what to do.
+[27:12] But I think the outcomes have been clearly demarcated.
+[27:17] Now, the ball is in your court in terms of how you plan this, how much of it is a learning,
+[27:23] how much of it is a completion. There's a difference between learning and completion.
+[27:30] And both of them are important.
+[27:33] If you ask me as a stakeholder, Prashant's biggest priority is completion.
+[27:39] Ask me, Prashant, there's a dead biggest priority is learning.
+[27:43] Another thing that I'd like you all to do for the duration of this project is
+[27:47] Prashant's your stakeholder. You're going to call him by name.
+[27:51] Because he's from APMG, he's used to a culture where people are not subservient.
+[28:02] He's used to a culture where people are confident young people and he would like to say the same.
+[28:08] I can see the smile on his face saying, yes, one chance and one not.
+[28:14] But on a serious note, I hope you're understanding why I'm saying this.
+[28:20] This is not to pull Prashant's leg, but actually to look at, you're in a cultured
+[28:25] professional environment here on, right?
+[28:28] The next three and a half weeks is timeline, process, procedure, guardrails.
+[28:35] It's all part of being professional. So please maintain that decorum and try to get it done.
+[28:41] That's also my side. We show the very best. Feel free to call me, meet me, visit our office anytime.
+[28:50] Thanks for that actually.
+[28:54] So if there are no further questions, we can close the call and we'll have one on Thursday evening around the same time.
+[29:01] Okay, 15 minutes. By the time you hopefully you should be able to present what you're trying to do allocation.
+[29:09] If that leave, we'll leave to you. Okay.
+[29:13] Thank you. Thank you. Have a nice evening.
